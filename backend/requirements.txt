@@ -1,0 +1,10 @@
+fastapi==0.141.1
+uvicorn==0.52.0
+sqlalchemy==2.0.51
+pydantic==2.13.4
+vaderSentiment==3.3.2
+numpy>=1.26
+scikit-learn>=1.4
+python-jose[cryptography]>=3.3,<4
+bcrypt>=4.1,<6
+python-multipart>=0.0.9,<1

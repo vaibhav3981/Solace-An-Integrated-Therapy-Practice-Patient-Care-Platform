@@ -1,0 +1,23 @@
+:root {
+  --solace-bg: #06090d;
+  --solace-shell: #080d12;
+  --solace-panel: #0c131b;
+  --solace-panel-raised: #111a24;
+  --solace-panel-soft: #151f2b;
+  --solace-border: rgba(170, 196, 214, 0.13);
+  --solace-border-strong: rgba(170, 196, 214, 0.22);
+  --solace-text: #f2eee7;
+  --solace-text-muted: #9ba9b6;
+  --solace-teal: #55c7b3;
+  --solace-blue: #5d8ee8;
+  --solace-amber: #f0b34d;
+  --solace-orange: #f28a3c;
+  --solace-purple: #7d65b8;
+  --solace-danger: #e9654f;
+  --solace-success: #78bd83;
+  --solace-radius-sm: 10px;
+  --solace-radius-md: 16px;
+  --solace-radius-lg: 22px;
+  --solace-shadow: 0 18px 50px rgba(0,0,0,.28);
+  --solace-glow-teal: 0 0 28px rgba(85,199,179,.12);
+}
